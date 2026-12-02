@@ -1,5 +1,5 @@
 <h1 align="center">🗺️ Riyadh District Price Map</h1>
-<p align="center"><b>An interactive choropleth of Riyadh districts colored by price per square meter, with a price slider and district search.</b><br>خريطة تفاعلية لأحياء الرياض ملونة حسب سعر المتر</p>
+<p align="center"><b>An interactive choropleth of Riyadh districts colored by price per square meter, with a price slider and district search.</b></p>
 
 <p align="center">
   <a href="https://mawadrezk.github.io/riyadh-map/"><img src="https://img.shields.io/badge/Live_Demo-Open_the_map-1976d2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo"></a>
