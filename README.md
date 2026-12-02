@@ -1,37 +1,62 @@
+<h1 align="center">🗺️ Riyadh District Price Map</h1>
+<p align="center"><b>An interactive choropleth of Riyadh districts colored by price per square meter, with a price slider and district search.</b><br>خريطة تفاعلية لأحياء الرياض ملونة حسب سعر المتر</p>
 
-# 🗺️ خريطة أسعار الرياض - Riyadh Map
-<img width="1583" height="824" alt="WhatsApp Image 2026-11-04 at 11 58 50 AM" src="https://github.com/user-attachments/assets/39e09992-5dcf-475f-9397-d6acc4060774" />
+<p align="center">
+  <a href="https://mawadrezk.github.io/riyadh-map/"><img src="https://img.shields.io/badge/Live_Demo-Open_the_map-1976d2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo"></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Leaflet-1.9.4-199900?logo=leaflet&logoColor=white" alt="Leaflet">
+  <img src="https://img.shields.io/badge/GeoJSON-Districts-4caf50" alt="GeoJSON">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/GitHub_Pages-Deployed-222?logo=github&logoColor=white" alt="GitHub Pages">
+</p>
 
-> مشروع تفاعلي لعرض خريطة مدينة الرياض مع البيانات العقارية والأسعار
-> ![خريطة أسعار الرياض](https://mawadrezk.github.io/riyadh-map/preview.png).
+<p align="center"><a href="https://mawadrezk.github.io/riyadh-map/"><img src="preview.svg" alt="Riyadh District Price Map preview" width="100%"></a></p>
 
-🔗 **Live Demo:** https://mawadrezk.github.io/riyadh-map/
+> ⚠️ **Demo data.** The price per m² on this map is generated in code for demonstration. It is **not** real market data. Replacing it with a real price dataset is the next step for this project.
 
-![Map Preview](https://img.shields.io/badge/Status-Live-green) ![GitHub Pages](https://img.shields.io/badge/Deployed-GitHub%20Pages-blue)
+## Overview
+This project shows how to turn a district boundary layer into a thematic map. Each Riyadh district is colored by a price class, and the user can narrow the map with a price slider or jump to a district by name.
 
-### ✨ المميزات
-- 🗺️ خريطة تفاعلية لمدينة الرياض
-- 📍 عرض الأحياء والمناطق
-- 💰 عرض متوسط أسعار المتر
-- 📱 متجاوب مع الجوال والكمبيوتر
-- ⚡ سريع وخفيف
+## Features
+- 🎨 **Choropleth coloring** in 4 classes: under 2,000, 2,000 to 3,500, 3,500 to 5,000, and over 5,000 SAR per m²
+- 🎚️ **Price slider** to show only districts up to a chosen price
+- 🔎 **District search** with suggestions (Arabic)
+- 💬 **Popup** with the district name and price per m²
+- 📍 **My location** button
+- 🧭 **Legend** and a reset button
+- 📱 Responsive layout
 
-### 🛠️ التقنيات المستخدمة
-- HTML5 / CSS3 / JavaScript
-- Leaflet.js / Mapbox للخرائط
-- GitHub Pages للاستضافة
-- Git & GitHub لإدارة الإصدارات
+## Tech stack
+| Area | Tools |
+|---|---|
+| Languages | JavaScript, HTML5, CSS3 |
+| Map | [Leaflet](https://leafletjs.com/) 1.9.4, OpenStreetMap tiles |
+| Data | GeoJSON district boundaries (`riyadh-only.geojson`) |
+| Hosting | GitHub Pages |
 
-### 🚀 التشغيل محلياً
+## Run locally
 ```bash
 git clone https://github.com/mawadrezk/riyadh-map.git
 cd riyadh-map
-# افتح index.html في المتصفح📂 هيكل المشروعjavascriptriyadh-map/
-├── index.html
-├── style.css
-├── script.js
-└── README.md🗺️ خريطة الطريق
-إنشاء الخريطة الأساسيةرفع المشروع على GitHub Pagesإضافة فلتر بحث للأحياءإضافة ألوان حسب متوسط السعرلوحة تحكم للإحصائيات👨‍💻 المطور
-Mohamed
-awad Rezk - GitHub
-⭐ لو عجبك المشروع اعمله Star!
+python -m http.server 8000
+# open http://localhost:8000
+```
+
+## Project structure
+```
+├── index.html            # map, styles and logic
+├── riyadh-only.geojson   # Riyadh district boundaries
+└── districts.geojson     # full districts file
+```
+
+## Roadmap
+- [ ] Load real price data instead of demo values
+- [ ] Add district statistics panel
+- [ ] Add a data source section
+
+## Author
+**Mohamed Kandil**, Survey and GIS Manager, Riyadh. Learning React and the ArcGIS Maps SDK.
+[GitHub](https://github.com/mawadrezk) · [LinkedIn](https://www.linkedin.com/in/mohamed-awad-kandiel)
