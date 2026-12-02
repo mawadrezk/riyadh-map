@@ -171,7 +171,7 @@
   function init() {
     try {
       var st = document.createElement('style');
-      st.textContent = '#searchBox{width:200px!important}#langBtn{top:auto!important;right:auto!important;bottom:14px!important;left:50%!important;transform:translateX(-50%)!important}';
+      st.textContent = '#searchBox{width:100%!important;min-width:0!important}.search-wrapper{width:190px!important;min-width:0!important;flex:0 0 190px!important}#langBtn{top:auto!important;right:auto!important;bottom:14px!important;left:50%!important;transform:translateX(-50%)!important}';
       document.head.appendChild(st);
     } catch (e) {}
     if (!NOBTN) {
